@@ -32,6 +32,20 @@ Email Me ✉️ **[sohaibmoeed999@gmail.com](mailto:sohaibmoeed999@gmail.com)** 
 
 <!-- Add more rows here, e.g. | [repo-name](https://github.com/sohaibmoeed999-ship-it/repo-name) | Python, MySQL | ✅ Done | -->
 
+## 🔥 My Streak
+
+<div align="center">
+
+![GitHub streak](https://streak-stats.demolab.com/?user=sohaibmoeed999-ship-it&theme=dark&hide_border=false)
+
+</div>
+
+## 📦 Live Repositories
+
+<!-- REPOS:START -->
+_Loading repositories..._
+<!-- REPOS:END -->
+
 ## 🏙️ My Contribution City
 
 <div align="center">
@@ -45,7 +59,6 @@ Email Me ✉️ **[sohaibmoeed999@gmail.com](mailto:sohaibmoeed999@gmail.com)** 
 <div align="center">
 
 ![GitHub stats](https://github-readme-stats.shion.dev/api?username=sohaibmoeed999-ship-it&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true)<br/>
-![GitHub streak](https://streak-stats.demolab.com/?user=sohaibmoeed999-ship-it&theme=dark&hide_border=false)<br/>
 ![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=sohaibmoeed999-ship-it&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
